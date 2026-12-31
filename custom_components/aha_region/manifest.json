@@ -1,6 +1,7 @@
 {
     "domain": "aha_region",
     "name": "aha region",
+    "categories": ["local_services"],
     "codeowners": ["@flabbamann"],
     "config_flow": true,
     "dependencies": [],
